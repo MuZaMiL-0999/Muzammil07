@@ -1,11 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <style>
+    /* Extra Responsive for iPhone 14 Pro Max and similar devices */
+    @media (max-width: 500px) {
+      .hero-section {
+        height: 32vh;
+        min-height: 180px;
+        background-position: center top;
+      }
+      .hero-content {
+        padding: 8px 2vw 8px 2vw;
+      }
+      .heading-inline {
+        gap: 4px;
+        margin-top: 2rem;
+      }
+      .heading-inline h1, .heading-inline h2 {
+        font-size: 1rem;
+      }
+      .hero-content p, .hero-content button {
+        font-size: 0.95rem;
+      }
+      .navbar ul {
+        gap: 16px;
+        padding: 16px 8px 16px 0;
+      }
+      .navbar-brand {
+        font-size: 1.1rem;
+        padding-left: 6px;
+        letter-spacing: 1px;
+      }
+    }
     
   
     
@@ -173,14 +203,15 @@
     }
 
       .footer-clean {
-      text-align: center;
-      padding: 24px 0 16px 0;
-      background: rgba(255,255,255,0.85);
-      font-size: 1.1rem;
-      color: #222;
-      margin-top: 32px;
-      border-radius: 0 0 18px 18px;
-      box-shadow: 0 -2px 12px rgba(0,0,0,0.04);
+  text-align: center;
+  padding: 24px 0 16px 0;
+  background: rgba(255,255,255,0.85);
+  font-size: 1.1rem;
+  color: #222;
+  margin-top: 32px;
+  border-radius: 0 0 18px 18px;
+  box-shadow: 0 -2px 12px rgba(0,0,0,0.04);
+  border-top: 4px solid #f90606;
     }
     .footer-clean h2 {
       font-size: 1.5rem;
@@ -310,7 +341,7 @@
 
 
 
-
+    
     <footer class="footer-clean">
       <h2>Contact Me</h2>
       <p>Phone: +91-8999791604</p>
